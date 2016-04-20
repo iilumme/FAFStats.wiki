@@ -1,3 +1,5 @@
 ###Welcome to the FAFStats wiki!
 
-Here you can find some documentation of FAFStats: "product backlog" and tasks.
+Here you can find some documentation of FAFStats: "product backlog".
+
+We will be using https://github.com/FAForever/api .
