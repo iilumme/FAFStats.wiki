@@ -14,3 +14,11 @@
 * As a guest I want to "register" to FAFStats via FAF API so that I can use its functionality
 * As a guest I want to login to FAFStats via FAF API so that I can create my user
 * As a guest I want to logout from FAFStats
+
+
+**Arvaa mikä ois siistii- ideat**
+
+* tags: fafstats moderaattorit voi lisää muille tagei. NIMI CSS-LUOKKA
+* fafstats moderator page: tagei, bannaus
+* most recent comments
+* kommenttien sisäkkäisyys
