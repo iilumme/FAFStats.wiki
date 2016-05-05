@@ -24,4 +24,8 @@
 * kommenttien sisäkkäisyys
 
 
-user luokkia: moderator, banned, normal, administrator
+user luokkia:
+* administrator 0
+* moderator 1
+* normal 2
+* banned 3
