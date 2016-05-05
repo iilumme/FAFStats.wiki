@@ -22,3 +22,6 @@
 * fafstats moderator page: tagei, bannaus
 * most recent comments
 * kommenttien sisäkkäisyys
+
+
+user luokkia: moderator, banned, normal, administrator
