@@ -13,3 +13,6 @@ stars: type, user_id, int
 rating: player_id, rating, month
 
 1st day of month: all ratings
+
+
+käytä modeleja esim user metodi taggedien hakuun
