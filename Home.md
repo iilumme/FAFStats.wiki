@@ -16,3 +16,6 @@ rating: player_id, rating, month
 
 
 käytä modeleja esim user metodi taggedien hakuun
+
+
+lemppari pelit
