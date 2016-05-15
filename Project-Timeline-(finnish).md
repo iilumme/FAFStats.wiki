@@ -31,9 +31,9 @@
 
 **14.5.16**	`8h`	small fixes, responsiveness, toasts, commenter profile pics, split replays page, top rated games…
 
-**15.5.16**	`8h`	small fixes, refactoring, responsiveness, comment amounts, frontend moderator authentication, refactor findGames, add search by map, more moderator controls
+**15.5.16**	`10h`	small fixes, refactoring, responsiveness, comment amounts, frontend moderator authentication, refactor findGames, add search by map, more moderator controls
 
-**Tunteja yhteensä:** `60.5`
+**Tunteja yhteensä:** `62.5`
 
 ### Iina Lumme
 **21.3.16**	`2h`	init
@@ -72,6 +72,6 @@
 
 **14.5.16**	`12,5h`	star_ratings, moderator, refactoring, trying to get FAF api login to work, Game, star ratings, moving functionality to models
 	
-**15.5.16**	`16h`	moving functionality to models, toasts, refactoring etc etc, refactoring, rights, tests a lot
+**15.5.16**	`17h`	moving functionality to models, toasts, refactoring etc etc, refactoring, rights, tests a lot
 
-**Tunteja yhteensä:** `101.5`
+**Tunteja yhteensä:** `102.5`
