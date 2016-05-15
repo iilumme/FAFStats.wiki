@@ -72,6 +72,6 @@
 
 **14.5.16**	`12,5h`	star_ratings, moderator, refactoring, trying to get FAF api login to work, Game, star ratings, moving functionality to models
 	
-**15.5.16**	`15h`	moving functionality to models, toasts, refactoring etc etc, refactoring, rights, tests a lot
+**15.5.16**	`16h`	moving functionality to models, toasts, refactoring etc etc, refactoring, rights, tests a lot
 
-**Tunteja yhteensä:** `100.5`
+**Tunteja yhteensä:** `101.5`
