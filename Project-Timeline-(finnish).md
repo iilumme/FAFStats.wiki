@@ -74,4 +74,6 @@
 	
 **15.5.16**	`17h`	moving functionality to models, toasts, refactoring etc etc, refactoring, rights, tests a lot
 
+**16.5.16**	`1h`	RatingGetter-job run manually, codeclimate
+
 **Tunteja yhteensä:** `102.5`
