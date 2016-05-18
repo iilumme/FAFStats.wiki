@@ -33,6 +33,9 @@
 
 **15.5.16**	`10h`	small fixes, refactoring, responsiveness, comment amounts, frontend moderator authentication, refactor findGames, add search by map, more moderator controls
 
+**Kurssin loppu Tunteja yhteensä:** `62.5`
+
+
 **18.5.16**	`1h`	Refactoring
 
 **Tunteja yhteensä:** `63.5`
@@ -76,8 +79,10 @@
 	
 **15.5.16**	`17h`	moving functionality to models, toasts, refactoring etc etc, refactoring, rights, tests a lot
 
+**Kurssin loppu Tunteja yhteensä:** `100.5`
+
 **16.5.16**	`1h`	RatingGetter-job run manually, codeclimate
 
-**18.5.16**	`1h`	Refactoring
+**18.5.16**	`2h`	Refactoring, ToastService
 
 **Tunteja yhteensä:** `103.5`
