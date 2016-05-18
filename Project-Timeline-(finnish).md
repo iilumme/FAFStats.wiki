@@ -33,7 +33,9 @@
 
 **15.5.16**	`10h`	small fixes, refactoring, responsiveness, comment amounts, frontend moderator authentication, refactor findGames, add search by map, more moderator controls
 
-**Tunteja yhteensä:** `62.5`
+**18.5.16**	`1h`	Refactoring
+
+**Tunteja yhteensä:** `63.5`
 
 ### Iina Lumme
 **21.3.16**	`2h`	init
@@ -76,4 +78,6 @@
 
 **16.5.16**	`1h`	RatingGetter-job run manually, codeclimate
 
-**Tunteja yhteensä:** `102.5`
+**18.5.16**	`1h`	Refactoring
+
+**Tunteja yhteensä:** `103.5`
